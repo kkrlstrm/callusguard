@@ -6,6 +6,10 @@ Agents make mistakes. Then they start a new session and make them again.
 
 callusguard turns repeated Claude Code and Codex failures into **reviewed operational guardrails** — learned from what your agents actually did, enforced where they act, and removed when they stop being useful.
 
+> callusguard is maintained as the guardrail package on PyPI. The wider learning loop, which also
+> turns repeated successes into skills, sub-agents and routes and measures each change against a
+> control, continues in [runtune](https://github.com/kkrlstrm/runtune).
+
 ```mermaid
 flowchart LR
     Work["Agent works"] --> Failure["Failure"]
