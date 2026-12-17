@@ -470,3 +470,7 @@ Apache-2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 Copyright (C) 2026 Kai Karlstrom.
 
 Relicensed from AGPL-3.0 in 0.4.0; the reasoning is in [NOTICE](NOTICE).
+
+---
+
+Built by [Kai Karlstrom](https://kaikarlstrom.com). Full portfolio map: [github.com/kkrlstrm](https://github.com/kkrlstrm).
